@@ -28,3 +28,6 @@ artifacts/notebook03/logs/
 
 # Notebook checkpoints
 .ipynb_checkpoints/
+
+# Local review scratch (pytest logs, diffs, file copies)
+.pycache_tmp/
