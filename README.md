@@ -29,7 +29,7 @@ deploy/
   speech-tunnel/                 SSH tunnel sidecar to the RunPod Speech API
   contracts/                     shared object-store key contract
   runpod/                        all-in-one RunPod image: Dockerfile, rootfs, staging kit, evaluation
-docs/           STATUS, RUNPOD, SPEECH, p4b-runbook, phase-0 design + ADRs, models/, archive/
+docs/           RUNPOD, SPEECH, p4b-runbook, phase-0 design + ADRs, models/, archive/
 models/         local embedding and OCR models (not in Git; see docs/models/)
 scripts/        CI/ops helpers; runpod/ for scripts run on the GPU pod
 ```
@@ -60,7 +60,6 @@ the RunPod image is built, tested and pushed to GHCR by
 
 | Topic | File |
 |---|---|
-| What is done, evidence level, what remains | [`docs/STATUS.md`](docs/STATUS.md) |
 | Bahnar Speech citizen flow | [`docs/SPEECH.md`](docs/SPEECH.md) |
 | RunPod: Speech API, tunnel, go-live plan | [`docs/RUNPOD.md`](docs/RUNPOD.md) |
 | All-in-one RunPod image: storage, restore, operations | [`deploy/runpod/README.md`](deploy/runpod/README.md) |

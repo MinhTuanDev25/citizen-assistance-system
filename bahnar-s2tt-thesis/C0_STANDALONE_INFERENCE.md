@@ -42,11 +42,15 @@ failures emit JSON (`config_error` / `output_error`) and exit 1.
 python -m pytest -q tests/test_c0_cascaded.py tests/test_c0_tokenizer.py tests/test_c0_speech.py
 ```
 
-## Status
+## Status at Step 7.2 (2026-10-15)
+
+This block is the state on 2026-10-15, before the RunPod runs. Later runs
+loaded both checkpoints and translated real Bahnar audio on RunPod (thesis
+Section 6.4; evidence bundle, CAS-OPS).
 
 ```text
 SOURCE_IMPLEMENTATION=PASS
-UNIT_TESTS=see reports/test_results.txt
+UNIT_TESTS=PASS (48 passed on 2026-10-15; rerun with the command above)
 CHECKPOINT_INTEGRITY=LOGIC_PASS
 PROVENANCE_SEMANTICS=PASS
 RESEARCH_CHECKPOINT_PROVENANCE=NOT_VERIFIED
